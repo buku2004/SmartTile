@@ -1,0 +1,12 @@
+# Tested design target: Python 3.10-3.12
+# Install a PyTorch build appropriate for your CPU/CUDA setup from https://pytorch.org/get-started/locally/
+torch>=2.2,<3.0
+torchvision>=0.17,<1.0
+streamlit>=1.32
+scikit-learn>=1.4
+pandas>=2.1
+numpy>=1.26
+Pillow>=10.0
+matplotlib>=3.8
+plotly>=5.19
+tqdm>=4.66
